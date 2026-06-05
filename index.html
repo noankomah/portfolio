@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nana Okai Ankomah | Portfolio</title>
+  <link rel="stylesheet" href="./dist/output.css" />
+</head>
+
+<body class="bg-slate-950 text-white">
+
+  <!-- HEADER -->
+  <header class="fixed left-0 top-0 z-50 w-full bg-black/70 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="#home" class="text-lg font-black tracking-wide text-white">
+        Nana Ankomah
+      </a>
+
+      <nav class="hidden items-center gap-8 text-xs font-semibold uppercase tracking-[0.25em] text-white/75 md:flex">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#projects" class="hover:text-white">Projects</a>
+        <a href="#publications" class="hover:text-white">Publications</a>
+        <a href="#skills" class="hover:text-white">Skills</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO IMAGE ONLY -->
+  <section id="home" class="relative h-screen w-full overflow-hidden">
+    <img
+      src="./assets/hero-bg.png"
+      alt="Nana Ankomah science and computing portfolio background"
+      class="h-full w-full object-cover object-center"
+    />
+
+    <!-- very light dark overlay so the header blends well -->
+    <div class="absolute inset-0 bg-black/10"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-white px-6 py-24 text-slate-900">
+    <div class="mx-auto grid max-w-6xl gap-12 md:grid-cols-[0.8fr_1.2fr] md:items-center">
+
+      <div class="overflow-hidden rounded-3xl bg-slate-100 shadow-xl">
+        <img
+          src="./assets/profile.jpeg"
+          alt="Nana Ankomah profile photo"
+          class="h-full w-full object-cover"
+        />
+      </div>
+
+      <div>
+        <p class="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-700">
+          About
+        </p>
+
+        <h2 class="text-4xl font-black leading-tight md:text-5xl">
+          Chemist, computational researcher, and applied software developer.
+        </h2>
+
+        <p class="mt-6 text-lg leading-8 text-slate-600">
+          I am a chemist with experience in cheminformatics and computational drug discovery,
+          applying molecular docking, network pharmacology, molecular interaction analysis,
+          and data-driven approaches to investigate biological systems and therapeutic targets.
+        </p>
+
+        <p class="mt-5 text-lg leading-8 text-slate-600">
+          My work sits at the intersection of chemistry, data analysis, automation, and applied
+          software systems. I use tools such as Python, JavaScript, SQL, SQLite, JSON, Pandas,
+          NumPy, Matplotlib, Git, GitHub, and Electron to build research workflows, automation
+          tools, and database-backed applications.
+        </p>
+
+        <p class="mt-5 text-lg leading-8 text-slate-600">
+          I am particularly interested in integrating artificial intelligence, molecular modeling,
+          and computational methods to accelerate drug discovery and rational therapeutic design.
+        </p>
+      </div>
+
+    </div>
+    <div class="mt-8 grid max-w-xl gap-4 mx-auto">
+        <div class="rounded-2xl border border-slate-200 p-5">
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-cyan-700">
+            Education
+          </p>
+          <p class="mt-3 font-bold">
+            BSc Chemistry
+          </p>
+          <p class="text-slate-600">
+            Kwame Nkrumah University of Science and Technology
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-slate-100 px-6 py-24 text-slate-900">
+    <div class="mx-auto max-w-6xl">
+      <p class="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-700">
+        Projects
+      </p>
+
+      <h2 class="text-4xl font-black md:text-5xl">
+        Selected technical work
+      </h2>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 shadow-lg">
+        <div class="mb-4">
+          <h3 class="text-xl font-semibold text-white">
+            Plant Metabolite Identifier
+          </h3>
+
+            <p class="mt-1 text-sm font-medium text-cyan-400">
+              Python Automation Tool for LC–MS Plant Metabolomics
+            </p>
+          </div>
+
+          <p class="text-sm leading-7 text-slate-300">
+            A Python-based research automation tool for screening LC–MS / HRMS feature
+            tables against curated plant metabolite libraries using ppm-based m/z matching.
+            The tool supports flexible CSV inputs, command-line execution, and export of
+            candidate metabolite matches for early-stage natural products research.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Python</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Pandas</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">LC–MS</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Metabolomics</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">CSV Automation</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Computational Chemistry</span>
+          </div>
+
+          <div class="mt-6">
+            <a
+              href="https://github.com/noankomah/plant_metabolite_identifier"
+              target="_blank"
+              class="inline-flex items-center rounded-full border border-cyan-500 px-4 py-2 text-sm font-medium text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950"
+            >
+              View GitHub Repo
+            </a>
+          </div>
+        </div>
+
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 shadow-lg">
+          <div class="mb-4">
+            <h3 class="text-xl font-semibold text-white">
+              Church Management Platform
+            </h3>
+
+            <p class="mt-1 text-sm font-medium text-cyan-400">
+              Electron, Express & SQLite Desktop Management System
+            </p>
+          </div>
+
+          <p class="text-sm leading-7 text-slate-300">
+            A modular desktop/web management system covering membership records,
+            announcements, welfare, service order, finance workflows, attendance tracking,
+            and role-based access for church administration.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Electron</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Express</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">SQLite</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">JavaScript</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Role-Based Access</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Workflow Systems</span>
+          </div>
+
+          <div class="mt-6">
+            <a
+              href="#"
+              class="inline-flex items-center rounded-full border border-cyan-500 px-4 py-2 text-sm font-medium text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950"
+            >
+              View Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 shadow-lg">
+          <div class="mb-4">
+            <h3 class="text-xl font-semibold text-white">
+              HymnVault
+            </h3>
+
+            <p class="mt-1 text-sm font-medium text-cyan-400">
+              Multilingual Data-Driven Hymn Web App
+            </p>
+          </div>
+
+          <p class="text-sm leading-7 text-slate-300">
+            A hosted multilingual hymn vault for English, Twi, and Dangme hymns.
+            Hymn collections are rendered dynamically from structured CSV and JSON files,
+            making it easy to add new hymn sets without changing the core interface.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">JavaScript</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">JSON</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">CSV</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">GitHub Pages</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Frontend Logic</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-slate-300">Structured Data</span>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a
+              href="https://noankomah.github.io/hymnvault/"
+              target="_blank"
+              class="inline-flex items-center rounded-full border border-cyan-500 px-4 py-2 text-sm font-medium text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950"
+            >
+              Live Site
+            </a>
+
+            <a
+              href="https://github.com/noankomah/hymnvault"
+              target="_blank"
+              class="inline-flex items-center rounded-full border border-cyan-500 px-4 py-2 text-sm font-medium text-cyan-400 transition hover:bg-cyan-500 hover:text-slate-950"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="bg-white px-6 py-24 text-slate-900">
+    <div class="mx-auto max-w-6xl">
+      <p class="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-700">
+        Publications
+      </p>
+
+      <h2 class="text-4xl font-black md:text-5xl">
+        Research publications
+      </h2>
+
+      <div class="mt-12 space-y-6">
+
+        <article class="rounded-3xl border border-slate-200 p-7">
+          <h3 class="text-xl font-black">
+            Production and Characterization of Activated Carbon from Coconut Shell for Adsorption of Lead (II) Ion from Waste Water
+          </h3>
+          <p class="mt-3 text-slate-600">
+            2024 · 16 citations
+          </p>
+          <a href="https://doi.org/10.48309/ajcb.2024.472061.1240" target="_blank" class="mt-4 inline-block font-bold text-cyan-700 hover:text-cyan-900">
+            View DOI →
+          </a>
+        </article>
+
+        <article class="rounded-3xl border border-slate-200 p-7">
+          <h3 class="text-xl font-black">
+            Production, Optimization, and Characterization of Biodiesel from Almond Seed Oil Using a Bifunctional Catalyst Derived from Waste Animal Bones and Almond Shell
+          </h3>
+          <p class="mt-3 text-slate-600">
+            2024
+          </p>
+          <a href="https://doi.org/10.29333/ejosdr/14740" target="_blank" class="mt-4 inline-block font-bold text-cyan-700 hover:text-cyan-900">
+            View DOI →
+          </a>
+        </article>
+
+        <article class="rounded-3xl border border-slate-200 p-7">
+          <h3 class="text-xl font-black">
+            Enhancing Jatropha Curcas Seed Oil-Based Biolubricants with Metal Oxide Additives: Synthesis, Characterization, and Performance Evaluation
+          </h3>
+          <p class="mt-3 text-slate-600">
+            2024 · 4 citations
+          </p>
+          <a href="https://doi.org/10.48309/PCBR.2024.467378.1366" target="_blank" class="mt-4 inline-block font-bold text-cyan-700 hover:text-cyan-900">
+            View DOI →
+          </a>
+        </article>
+
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="https://www.researchgate.net/profile/Nana-Ankomah" target="_blank" class="rounded-full border border-slate-300 px-6 py-3 text-sm font-bold hover:bg-slate-100">
+          ResearchGate
+        </a>
+
+        <a href="https://scholar.google.com/citations?hl=en&user=gQ38HdsAAAAJ" target="_blank" class="rounded-full border border-slate-300 px-6 py-3 text-sm font-bold hover:bg-slate-100">
+          Google Scholar
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- SKILLS -->
+  <section id="skills" class="bg-slate-100 px-6 py-24 text-slate-900">
+    <div class="mx-auto max-w-6xl">
+      <p class="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-700">
+        Skills
+      </p>
+
+      <h2 class="text-4xl font-black md:text-5xl">
+        Technical, AI workflow, and research strengths
+      </h2>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">AI & LLM Workflows</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>LLM tool/function calling</li>
+            <li>Agentic workflow design</li>
+            <li>Human-AI conversation simulation</li>
+            <li>Prompt and verifier design</li>
+            <li>AI response evaluation</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">JSON, API & Verification</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>JSON schema interpretation</li>
+            <li>Function argument construction</li>
+            <li>Tool selection and verification</li>
+            <li>SQL-based workflow verification</li>
+            <li>Edge-case and failure handling</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">Data Analysis & Automation</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>Python </li>
+            <li>Pandas, NumPy, Matplotlib</li>
+            <li>Data cleaning and extraction</li>
+            <li>Workflow automation</li>
+            <li>Excel and Google Sheets · 6+ years</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">Software Systems</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>JavaScript </li>
+            <li>SQL / SQLite </li>
+            <li>Electron / Express / SQLite development</li>
+            <li>Frontend-backend-database debugging</li>
+            <li>Git and GitHub workflows</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">Computational Chemistry</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>Cheminformatics</li>
+            <li>Molecular docking</li>
+            <li>Network pharmacology</li>
+            <li>Molecular interaction analysis</li>
+            <li>Computational drug discovery</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-white p-7 shadow-sm">
+          <h3 class="text-xl font-black">Collaboration Tools</h3>
+          <ul class="mt-5 space-y-3 text-slate-600">
+            <li>Google Workspace</li>
+            <li>Google Docs, Sheets, Drive, and Meet</li>
+            <li>Cloud-based collaboration</li>
+            <li>Technical documentation</li>
+            <li>Structured task design</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-white px-6 py-24 text-slate-900">
+    <div class="mx-auto max-w-6xl">
+      <p class="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-cyan-700">
+        Contact
+      </p>
+
+      <h2 class="text-4xl font-black md:text-5xl">
+        Contact & Collaboration
+      </h2>
+
+      <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
+        My current professional interests include AI training, LLM evaluation, function-calling
+        workflows, prompt review, data validation, technical research support, computational
+        drug discovery, Python automation, and applied software development.
+      </p>
+
+      
+
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="mailto:nanaankomah.work@gmail.com" class="rounded-full bg-slate-950 px-7 py-3 text-sm font-bold text-white hover:bg-slate-800">
+          Email Me
+        </a>
+
+        <a href="https://linkedin.com/in/nanaoankomah" target="_blank" class="rounded-full border border-slate-300 px-7 py-3 text-sm font-bold hover:bg-slate-100">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" class="rounded-full border border-slate-300 px-7 py-3 text-sm font-bold hover:bg-slate-100">
+          GitHub
+        </a>
+
+        <a href="https://scholar.google.com/citations?hl=en&user=gQ38HdsAAAAJ" target="_blank" class="rounded-full border border-slate-300 px-7 py-3 text-sm font-bold hover:bg-slate-100">
+          Google Scholar
+        </a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
